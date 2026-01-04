@@ -1,0 +1,32 @@
+/* Brand palette overrides
+   These override Tailwind v4's generated CSS variables so existing utility classes
+   (e.g. bg-slate-900, text-amber-400, from-slate-900/50) render using this palette.
+*/
+
+:root {
+  /* Primary */
+  --color-amber-500: #c9a24d;
+
+  /* Map commonly-used amber shades in this app to the primary amber.
+     (The app uses amber-400/500/600 utilities.) */
+  --color-amber-400: var(--color-amber-500);
+  --color-amber-600: var(--color-amber-500);
+
+  /* Slate background ramp */
+  --color-slate-950: #0f2433;
+  --color-slate-900: #132b3d;
+  --color-slate-800: #2d4a5e;
+
+  /* Additional palette (available for future use) */
+  --color-emerald-950: #0f3324;
+  --color-emerald-500: #4CAF50;
+
+  --color-rose-950: #331a1a;
+  --color-rose-500: #f44336;
+
+  --color-indigo-950: #12222f;
+
+  --color-zinc-950: #000000;
+
+  --color-white: #ffffff;
+}
